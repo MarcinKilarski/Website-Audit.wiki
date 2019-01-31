@@ -518,3 +518,356 @@ a space character, instead of an underscore, which may join words. This will hel
 rank for multi-word queries, so make sure that words in your URLs are always separated by a
 hyphen.
 
+3. Technical
+Overview
+This section covers more technical aspects of Search Engine Optimisation, which unlike On-Site
+and On-Page SEO, will almost certainly require your developer’s support.
+The main purpose of this section is to ensure that nothing prevents your important pages from
+appearing in search results, while also assuming that any pages that should not be displayed in
+search results are not there.
+We will determine if search engines can see your content and whether they have access to all
+the files that make up the pages. We will also establish if search engines can flawlessly crawl
+your website to discover new and updated pages quickly.
+
+3.1. Page Indexation
+Overview
+Page indexation allows us to check if there are any indexing issues present on your site. These
+issues cause the search engines to maintain an incorrect index of the number of pages from
+your site that appear in the search results.
+We then compare this number with the pages we are able to find on your website. This way we
+are able to establish if people can find all of your content in major search engines.
+If search engines have indexed substantially fewer pages than we were able to discover on your
+site, this could mean search crawlers have a problem with discovering your content or are
+prevented from showing them in their results.
+On the other hand, if more pages are indexed than you have on your site, this may indicate that
+you have an issue with duplicate or auto-generated content, which could be hindering your
+ranking.
+It is crucial that all your important pages appear in the search results, as every indexed quality
+page is an additional point of entry for users to your site.
+
+3.2. Pages Restricted From Indexing
+Overview
+There are situations when you want to block search engines from crawling and indexing specific
+pages on your site. This allows you to prevent duplicate content and sensitive information from
+being displayed in search results. Furthermore, you should restrict Google and Bing from
+indexing your ‘Thank you’ pages, as they can cause conversion-tracking issues.
+However, often sites have wrong pages or even the whole section of the website blocked. This
+may cause search engines not to be able to crawl your important pages, eliminating them from
+search results. This also hinders these pages from passing any accumulated ranking signals to
+other pages on your website, as Google cannot access them. This could result in a lower
+performance of your site in search.
+Therefore, it is a good practice to periodically check which pages your site restricts search
+engines from crawling and indexing.
+
+3.3. URL Parameters
+Overview
+A URL Parameter is a string that some websites add to the end of a URL to change the content
+of the page. For example: ?sort=price_ascending would sort the products on the page by price,
+and ?lang=fr would switch the content of the page to French version. However, pages with URL
+parameters visible in search results are often seen as confusing and less trusted to users, as
+they are not always easy to understand.
+Such pages may be seen by search engines as duplicate content if not managed properly. This
+is because they are by default eligible to appear in search results, but they add little or no value
+to the original content.
+Furthermore, URL parameters could lead to ranking signals being divided among several pages,
+instead of strengthening the ranking position of the original page.
+Finally, with sites that have a large number of pages, URL parameters waste search crawlers’
+resources, which could be used elsewhere to discover new or updated content on your site.
+To prevent this, you can inform Google by using their Search Console and Bing via their
+Webmaster Tools that pages with specific URL parameters are duplicates and should, therefore,
+be de-indexed, or assure them that they are unique and should appear in search results.
+
+3.4. Hypertext Transfer Protocol Secure (HTTPS)
+Overview
+HTTPS encrypts the connection between a user and your website, securing any sensitive data
+that the user may have submitted on your site, such as personal details, password, and credit
+cards. Pages that are served over an HTTPS connection also get a small ranking boost in
+Google.
+Without encryption, a user is exposed to a ‘man-in-the-middle’ attack. This is where a hacker
+can obtain sensitive information during the process of sending them from a user to your system.
+Personal information exposed in this way can lead to serious problems for your customers.
+Therefore, from January 2017, Google began showing a ‘Not Secure’ warning in their Chrome
+browser on sites that request users to input their person information, password or credit card
+information without providing a secured connection. In the long term, they plan to label all pages
+without HTTPS with this message and a red triangle warning to be more honest with searchers.
+This has the potential to have a serious impact on a number of conversions on your site and
+damage your brand image. All websites should use HTTPS.
+
+3.5. Canonicalization
+Overview
+Often people may use various URLs to load or link to your page. For example:
+• http://example.ie
+• http://example.ie/index.php
+• http://Example.ie
+• http://example.ie/Index.php
+This creates a problem, as these URLs act as duplicates of the same page. When people link to
+those pages, the ranking benefit is divided amongst multiple URLs rather than being awarded to
+the original one.
+This means that the duplicates weaken the popularity of the main page. These duplicates
+compete with the original page for room in Google and Bing searches, instead of improving its
+ranking position.
+You can combat this issue by adding rel=‘canonical’ to your pages, which directs search
+engines to the main URL. When a search engine knows which version is canonical, it can count
+the ranking signals accumulated by multiple URLs and assign them to the original page. Using
+this tag will help you improve the ranking of your original pages.
+
+3.6. 301 Redirects
+Overview
+‘301 redirects’ are used to indicate to the search engines that the old page won’t be used any
+longer, presenting the new page to them instead. This helps move users and accumulated
+ranking signals from an old page to the new one.
+However, using ‘301 redirects’ can reduce the speed of the page loading, and may discount
+some of the transferred ranking signals. Therefore, we recommend using a direct link whenever
+possible.
+
+3.7. 302 Redirects
+Overview
+302 redirects’ behave in exactly the same manner as ‘301 redirects’ by automatically moving
+visitors and the search engines from one URL to another. However, there is one small
+difference in that ‘302 redirects’ are used to pass on ranking signals, as they indicate that the
+change is temporary, and the old page will be back soon.
+Recently, Google’s Search Team announced that 301 and 302 redirects do not cause a loss of
+any PageRank, which is one of the stronger ranking factors. However, some sites still see
+ranking improvements when ‘302 redirects’ are converted to 301s or when they are converted
+into direct links.
+It’s best to avoid using ‘302 redirects’ and instead use the permanent ‘301 redirects’ or, even
+better, a direct link wherever possible.
+
+3.8. Meta Refresh
+Overview
+A meta refresh is a client-side (as opposed to server-side) redirect, which Google’s Webmaster
+Trends Analyst John Mueller strongly discourages from using. It was heavily abused in the past
+by spammers who inserted it into a page’s metadata, as it automatically redirects visitors to
+pages with unrelated or malicious content.
+This causes confusion with users and puts them at risk, resulting in most search engines not
+wishing to see them on crawled sites. Therefore, whenever you want to redirect users from one
+page to another, a ‘301 redirect’ should be used instead of a meta refresh.
+
+3.9. Redirect Chains
+Overview
+A redirect chain is when a visitor is redirected several times in a row before they land on a final
+page. This usually occurs when a page’s URL is changed frequently, with a new redirect created
+each time rather than updating the old redirect.
+A redirect loop is the worst example of a redirect chain, as it creates a loop of never-ending
+redirects, which results in the user not being able to view the page. This usually occurs when
+redirects have been incorrectly set up on a website.
+Redirect chains cause the page to take longer to load and may decrease the value of the
+ranking signals. Moreover, Google indicated in 2011 that their search crawlers may give up
+following more than 4 or 5 redirects in a row. This means that your final page may not be seen
+by search engines and may not appear in the search results.
+All redirect chains should be fixed by changing them to a direct link or a single redirect.
+
+3.10. Redirects to Preferred Domain
+Overview
+Users and search engines may be able to access your pages by using different versions of your
+site’s URL:
+• HTTP + www (e.g. http://www.example.ie)
+• HTTP + non-www (e.g. http://example.ie)
+• HTTPS + www (e.g. https://www.example)
+• HTTPS + non-www (e.g. https://example.ie)
+Each website should help its visitors navigate to a page with the correct version of the domain.
+This can be resolved by setting up a directive on your server, which will automatically redirect
+users to the correct URL. This way, your users will not see a ‘Not Secure’ label when landing on
+an unsecured version of your domain. Furthermore, your ranking signals will not be split when
+linked to the www version of your domain instead of non-www, and vice-versa.
+It is important to pick one main version of your domain and set up redirects from the other ones
+to avoid any issues in the future.
+
+3.11. 4XX Client Error
+Overview
+Users and search engines encounter 4XX errors (e.g. 404 Error: Page Not Found) when trying
+to visit a page that cannot be found. This may be caused by a broken link to a page or a file that
+was removed, but also when a URL of a page was changed or misspelt.
+In this situation, the user and search engines are redirected to a ‘Page Not Found’ instead of the
+page they were looking for. This could frustrate some users, having a negative impact on their
+perception of the state of your website and your brand.
+Furthermore, it prevents some of the ranking signals accumulated by the previous version of the
+page (like links from other sites pointing to it), from benefiting your website, as it was confirmed
+on Twitter by Google Webmaster Trends Analyst Gary Illyes. It is always beneficial to fix those
+links.
+If the page does not exist any longer, you should set up a redirect on your server to send users,
+search engines, and ranking signals to the next most relevant page on this topic. However,
+avoid redirecting all URL-s that cause 4XX error to the home page. This may confuse users, and
+search engines will treat it as a soft 404 (more about it in the next section) if it does not provide
+the answer they were looking for. As a result, the passed ranking signals will stop benefiting the
+page you pointed to.
+
+3.12. Soft 404 Client Error
+Overview
+When search engines crawl 404 pages and do not see a special 404 code sent by your server
+with the missing page, they mark such pages in their system as soft 404. This might happen due
+to an error in the server configuration. Pages marked as soft 404 are treated the same as a
+normal 404 pages, and the ranking signals accumulated by them are ignored.
+Often search engines use soft 404 also in other situations. For example, when sites redirect
+backlinks to the home page from 404 pages. This way the backlinks are ignores if the final page
+does not contain the content that was on the page that is gone.
+It’s important to monitor when search engines use soft 404 in relation to your pages and fix them
+by configuring the server properly and redirecting users to pages with very similar content when
+you decide to remove a page from your site.
+
+3.13. 5XX Server Error
+Overview
+Errors that begin with the digit ‘5’ indicate cases in which the server is aware it has encountered
+an issue or is otherwise incapable of performing the request. These errors should be monitored,
+and their causes investigated, as they may indicate a more serious problem.
+When occurred often, this could cause a negative impact, as your site’s reliability will be
+diminished in the eyes of the search engines. They may not be inclined to sending users to
+pages that are not available.
+
+3.14. Preventing Directory Snippets
+Overview
+The description of your pages that you would like to display in search results may be replaced
+by Google or Bing with information from third-party directories. Open Directory Project (ODP) is
+one of these sources. Search engines may display a text taken from ODP as a ‘meta
+description’ of your page when they believe it benefits the user.
+This could result in a loss of control over what text is being shown below your pages in search
+results, which could lead to fewer people clicking on a link to your site. You can prevent the
+search engine from using the ODP information by adding ‘noodp’ to the robots meta tag in your
+pages.
+
+3.15. Sitemap for Robots
+Overview
+A sitemap for robots (XML sitemap) is a list of all pages you would like to have indexed by the
+search engines. This provides the search engines with an easy way to identify all of them in one
+place, ensuring no pages that are vital to your business are missed. This also helps search bot
+to crawl more intelligently when they visit your website.
+Sitemap for Robots can provide crawl bots with information, such as when a page was last
+updated, how often it tends to change, how important it is to your website, and more. It should
+be located one directory structure from your home page (e.g. https://example.ie/sitemap.xml).
+To keep your sitemap organised and your pages prioritised for the search crawlers, it is
+recommended to create a separate sitemap for each type of content on your website:
+• Pages
+• Products
+• Posts
+• Videos
+• PDFs
+The XML sitemap should be updated each time you add a new page or make changes to an old
+page. It should also include a date of when a page was last updated. When the crawl bots visit
+your site, they easily identify new or updated pages that have a higher priority to be crawled.
+You should not include pages with redirects or those that should not be indexed, as this will
+waste what limited time the search crawlers have to crawl all of your pages, lowering their trust
+in your website’s sitemap accuracy.
+
+3.16. Crawlable Resources
+Overview
+Search engines want to crawl all files that create your pages. This allows them to discover all
+content, and then check whether the website uses any forbidden practices which can mislead
+them to obtain a higher rank position.
+Therefore, sites that block crawlers from going through JavaScript, CSS and image files may be
+automatically suspect, not be considered as mobile friendly or even your content may not be
+seen by them. In the result your pages will rank lower. Your site should be transparent and allow
+the search engines to crawl all files used to create your website’s pages.
+
+3.17. Page Render
+Overview
+Occasionally, an issue may cause search engines to not see your pages in the same way as
+you or your users can. This may cause these pages to have lower search visibility than they
+should, as Google or Bing cannot rank your pages for queries they cannot find in your content.
+It is crucial to ensure all of your content is visible to search engine crawlers on desktops and
+especially on mobile phones.
+
+3.18. Google Publisher Markup
+Overview
+The Publisher markup is a piece of code you can add to your website, which links information
+that is displayed on your business’ Google + account. This way, the search engines have a
+better understanding of your brand. Even if you do not have a Google My Business listing,
+Google will still display your company’s name, logo and other available information next to your
+website’s pages when a user searches for your brand.
+To do this, a rel=‘publisher’ schema markup should be added to your site’s business pages. You
+should also have a link on your Google+ page to your site, as this will confirm that these two
+entities belong to the same business. Through this, you can strengthen your brand visibility in
+search results.
+
+3.19. Schema Markup
+Overview
+Schema markup provides search engines with specific information regarding your content, so
+they no longer need to guess or interpret what they find on your website. This helps search
+engines understand what specific sections of your pages are for and how they can be valuable
+to users.
+Examples of information you can markup on your site are other profiles and sites owned by your
+business, articles, contact details, products, reviews, courses, recipes, events, and many more.
+There are two methods of implementing Schema markup on your website: microdata and
+JSON-LD. JSON-LD is the preferred choice of the search engines. This adds marked-up
+information to the top part of your website, and as with a Title tag and meta description, is only
+visible to the search engines.
+Currently, Schema markup is not a ranking factor, although Google have announced that they
+require it to feature your content in voice search. They state that more than 20% of all mobile
+searches are performed with voice commands. This creates an opportunity for your business to
+gain an advantage over your competitors and potentially dominate voice search results in your
+industry.
+
+3.20. Rich Cards
+Overview
+Rich cards are search features that use information you have marked up with schema to
+enhance the appearance of your pages in search results. As they help you stand out from your
+competition, they significantly increase the click-through rate to your site.
+An example of this for a restaurant could be a list containing the following information: local
+business reviews with an average star rating and the number of reviews, a list of events with
+their respective dates, a recipe with a featured image, an average star rating and the time taken
+to prepare a meal.
+
+3.21. Language Markup
+Overview
+If you use several languages on the same page, you prevent search engines from figuring out
+what is the primary language of that page and for which audience it is suited. Moreover, you risk
+the page in question being categorised by search engines in only one of the languages, though
+not necessarily your primary language.
+This situation could result in less traffic to your website and your pages to appear in countries
+where your business does not operate, rather than your primary market. Therefore, it is
+important to markup languages with ‘hreflang’ tags whenever your site has content in more than
+two of them. These tags clearly label different language versions of your content and link them
+together. This helps search engines to understand which language your content is available in,
+allowing them to show the most relevant pages to your users who may speak a different
+language.
+
+3.22. Frames
+Overview
+A frame is a HTML element that will copy everything from an external page and embed it into
+your page. This is often used to pull advertisements and widgets to display on your website.
+Although a frame may look nice, it will essentially be loading another page within yours. In this
+situation, the search engines may not associate this content with your page as it belongs to
+another website. When the search engines want to send a user to the information within these
+frames, they will often link to the frame directly, rather than to your page. Furthermore, as they
+load additional pages within yours, it extends the time needed to display all elements on your
+site.
+Therefore, it is always best to avoid using frames on your website whenever possible. If you
+must use a frame, ensure you provide alternative text in a ‘NOFRAME’ tag describing the
+content within the frame. This will improve the experience for visually impaired users and those
+who have ‘frames’ disabled on their devices.
+
+3.23. Server Up-time
+Overview
+A server which hosts your website can sometimes be down due to a variety of reasons.
+Examples of these include software updates, system and hardware errors, maintenance and
+various other factors. When this happens, customers and search engines may not be able to
+view your site for a significant amount of time.
+Unfortunately, no hosting provider can guarantee 100% up time of its server. Big service
+providers such as Amazon promise a monthly up time of at least 99.95%, while other companies
+state your website will be available 99-99.9% of the time. However, this number is often lower.
+It is vital to monitor your server up time in order to identify any problems and detect how often
+search engines and users may be able to access your website. If your server is frequently down,
+search engines will may consider your site unreliable and won't suggest it to their users. A
+reduction in server up time may also damage your brand image in the eyes of your customers.
+When your hosting provider fails to deliver a reliable service, it is best to contact them to
+address the issue immediately. If the situation does not improve, you should consider switching
+to a different hosting provider.
+
+3.24. Accelerated Mobile Pages (AMP)
+Overview
+Accelerated Mobile Pages are a new initiative from Google. If your site is slow to load on mobile
+phones, coding your mobile pages using AMP could be the best solution as these enable your
+pages to load almost instantly.
+AMP does not replace your current mobile site. AMP will create a simpler version of your pages,
+which contains less code and fewer features that usually make pages load slower. These will
+then be displayed in the search results on smartphones rather than your current pages.
+Unfortunately, AMP still isn’t used by search engines as a ranking signal, and therefore won't
+improve the ranking position of your page. However, Google strongly promotes them in its
+search results by using the following search features:
+• Distinguishing them from the normal pages by labelling them with an AMP icon
+• Making AMP more prominent in Google’s Top Stories than normal pages
+• Showing AMP multi-source carousal on the top of search results
+• Displaying a single-source carousal down the search results page
+Accelerated Mobile Pages are ideal for news and content-rich sites. However, they can also
+help other websites gain extra visibility in a search. Therefore, every website should consider
+creating AMP versions of its pages.
+
