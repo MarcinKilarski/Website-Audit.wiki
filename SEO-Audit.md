@@ -871,3 +871,251 @@ Accelerated Mobile Pages are ideal for news and content-rich sites. However, the
 help other websites gain extra visibility in a search. Therefore, every website should consider
 creating AMP versions of its pages.
 
+4. User Experience
+Overview
+User experience places importance on making the process of obtaining information from your
+website as fast and easy as possible for users Additionally, ensuring your users have a positive
+experience when visiting your site will improve your rank, help to build a positive brand image
+and increase customer loyalty.
+In regard to the search engines, it is extremely important for your website to provide their
+searchers with a great user experience. When searchers are happy with the results provided by
+Google or Bing, they will be wanting to return to these search engines more frequently. This will
+lead to the continuing growth of these companies.
+
+4.1. Mobile Friendly Test
+Overview
+This section evaluates how well your website adapts when needing to fit onto the small screens
+of mobile devices. Ensuring your site is adapted effectively will provide users with an enjoyable
+experience and make it easier for them to find what they are searching for.
+A mobile friendly test will check the size of your clickable elements and fonts, as well as
+ensuring your content fits onto the screens of mobiles.
+Up to 80% of your website’s monthly visitors can come from mobile phones. Because these
+users are on the go, they will tend to be less patient when loading your pages. If your website is
+difficult to navigate or to read on a small screen, users will more than likely head to your
+competitors. Needless to say, this can have a significant impact on your business revenue.
+Your website should always aim to meet all of Google’s mobile friendly requirements, otherwise
+it may not even appear in the search results when a user is searching for your products and
+services on a mobile.
+
+4.2. PageSpeed Insights
+Overview
+Google developed the PageSpeed Insights tool to help test how well our sites are optimised for
+page loading. This tool will check sections of your site that are known for slowing down sites and
+will then suggest how you can fix them.
+Although it doesn’t cover every aspect you could optimise to speed up your site, it does offer a
+good starting point to base your changes on. Furthermore, some of the elements checked by
+this tool are used to rank your page in Google.
+After performing this test, your website receives a score between 0 and 100. The higher the
+number, the more optimised your website is in the eyes of Google. A score below 65 points is
+deemed to be poor and will hurt your ranking. A score of 65-85 is deemed to be acceptable and
+any score above 85 is treated as good.
+It is essential to invest some time optimising your site for speed, as Google’s patent ‘Using
+resource load times in ranking search results‘ argues that ‘given two resources that are of
+similar relevance to a search query, a typical user may prefer to visit the resource having the
+shorter load time.’
+
+4.3. Response Time
+Overview
+A Response Time indicates the time taken from requesting your page in a browser to getting the
+raw HTML file of your page with its content for a browser or search engines to see. This time is
+affected by the amount of traffic your website receives, the distance between a user and the
+server from which your pages are sent, as well as how well your server and your site are
+optimised.
+The longer that search bots have to wait for your pages to load, the more time is wasted that
+could be spent on discovering new or updated content elsewhere. More importantly, your users
+will also need to wait longer for your content to appear in their browsers.
+As a result, search engines use the response time as one of the ranking signals that help them
+to determine how good is the experience that your site provides to a user, eventually affecting
+the rank in search results. You should keep this time as short as possible - ideally not exceeding
+200 milliseconds.
+
+4.4. Pop-ups
+Overview
+Google started lowering ranking of pages that show intrusive interstitials to visitors on mobile
+devices or even removing them from their search results. This is because these pop-ups and
+ads which push the top part of the content further down the page make more difficult and even
+frustrating to access the information that the users are looking on your site.
+To add to this, the search engines could interpret pop-ups that appear after loading the page or
+a scroll action to be the main content of that page if they cover the majority of the screen. In this
+situation, the original content could be discounted, decreasing its ranking position.
+Login, cookies and age verification interstitials will continue to be acceptable, in the same way
+as top bar ad banners, as they do not take up a substantial amount of space on the screen.
+Furthermore, exit pop-ups, those that appear when a user wants to leave a page, are still
+allowed.
+It is recommended to limit the usage of the intrusive interstitials on desktop and mobile to a
+minimum. Customers hate them, and in order to protect your ranking and your brand, it’s better
+if they do not encounter them on your site.
+
+4.5. Ads
+Overview
+Another ranking factor Google added to its algorithm back in January 2012 was the page layout
+algorithm improvement. This punishes pages where ads take most of the visible space,
+especially above the fold. Google knows users do not want to visit these types of websites,
+meaning they will avoid showing them in their search results.
+You should always consider being consistent with where you show ads. Ideally, they should be
+at secondary locations within your page or in the margins. This will help you to retain the key
+areas of the page for quality content, yet still provide a balanced mix of content and
+advertisements. If you decide to place them within the main body of your page, Google
+recommends not having more than two ads there.
+Moreover, the search engines require all links in all ads to be tagged as ‘nofollow’ which will
+prevent ranking signals from being sent to the advertiser through this paid placement.
+
+4.6. Hidden Content
+Overview
+Hidden content is text or images that are not initially visible on your page, but it is in your page
+source code. Usually, it is hidden behind a tab, an accordion or a button and requires some
+action from the user to see it.
+It may end up rarely being seen by users, and because it is hidden in the first place, the search
+engines do not consider it as a vital part of your page. Therefore, Google reduces the weight of
+hidden content in search.
+On mobile phones, due to limited space, Google states that it is acceptable to place your
+content behind tabs and accordions. However, it is still recommended to not hide any important
+content from users on desktops.
+
+4.7. Sliders
+Overview
+Sliders were heavily used on websites in the past, as they offered a visually appealing way of
+displaying information and allowed sites to place more content into the same space on the site.
+However, due to the fact that nowadays most users are in a hurry, they do not stay long enough
+in one part of your site to get to see the information that is on all of your slides.
+Because only one slide is visible at a time, the rest of the content stays hidden to the user.
+Therefore, the search engines will devalue this content as it has a smaller chance of being seen.
+In addition to this, as these slides tend to look similar to banner ads, the human eye has learned
+to ignore them. Very often, people will skip them entirely, eventually scrolling down or navigating
+to a different page.
+Lastly, most sliders are very heavy and will also significantly slow your site’s loading times if not
+optimised correctly.
+For these various reasons it is always best to avoid them or, at the very least, exclude them
+from the important information.
+
+4.8. Sitemap for Humans
+Overview
+In February 2016, Google updated its Webmaster Guidelines and added a recommendation for
+you, as a site owner, to include on your websites a human-readable site map. This should list all
+of the important pages on your site, which provides an alternative means for visitors to find what
+they're looking for. Having this on your site may help you improve your ranking in Google.
+The sitemap should list pages grouped together in a logical way. When the number of links is
+higher than 100, it is recommended to break them down into multiple pages. The link to that
+sitemap should be easily accessible, and we recommend placing it in your website’s footer.
+
+4.9. Breadcrumb Navigation
+Overview
+A breadcrumb navigation is a secondary navigation that helps visitors to quickly understand
+where they are currently located on your site. They also provide the visitors with additional
+information on how your website is structured. This helps them easily move to a different level of
+your site’s hierarchy.
+The breadcrumb navigation can also be selected by the search engines and displayed in the
+search under your page, rather than a standard URL of your page, which will make it easier for
+users to read.
+Google recommends using breadcrumbs on your site, as users find them helpful. The easier
+your website is for searchers to find their required information, the higher the chance of it
+ranking closer to the top of search results.
+
+4.10. 404 Page
+Overview
+This page appears when a user or a search engine wants to see a page or file that cannot be
+found due to it being moved or removed from your site. It is important to be as helpful as
+possible in this situation in order to avoid having the user leave your site due to a bad
+experience.
+404 Page (aka Page Not Found) is an opportunity for your business to retain these users by
+providing them with an alternative way of finding what they are looking for. A well-designed 404
+page can mitigate a bad experience of not finding an answer for which a user is looking for.
+To improve user experience significantly, you should design a custom 404 page with a list of
+relevant pages to one that the user was looking for on your website and an eye-catching image.
+This page should also clearly state that the page they were looking for couldn’t be found. Other
+helpful elements include search boxes, the most popular pages on your site, a suggestion that
+the URL might be misspelt, and a quick way to report a broken page. Additionally, the 404 Page
+should have a consistent design with the rest of your website, including your business logo, site
+navigation and footer.
+
+4.11. Search
+Overview
+Search box allows users to quickly find what they need on your site. A small text entry field
+suggests that people should enter shorter queries. However, if people need to enter longer
+queries in order to find the content they desire from your site, make sure you provide them with
+a sufficiently long text entry field.
+There are two ways to improve the search functionality on your site. Firstly, you should ensure
+the search term is repeated on the results page. This allows users to see if what they searched
+for is spelled correctly. By leaving this in the search field for the users to see, they are able to
+edit and refine their search if your site were to return multiple results.
+Secondly, you should list the search results in order. Each result should have the standard
+format of a thumbnail, title of a page, description and the URL. Thumbnail photos are extremely
+useful for guiding users towards the right content and can provide more information to them.
+The first line of text linked to the thumbnail should contain the title of the page. The description
+text should be made up of the page summary.
+
+4.12. Text in Images
+Overview
+Some websites style their headings and other sections by adding images that contain text.
+Unfortunately, though Google has an approved patent from 2008 titled ‘Recognizing text in
+images’, Google Webmaster Trends Analyst Gary Illyes still advises us not to include text in
+images. Probably search engines still have issues with being 100% confident in reading and
+understanding the text within these images.
+Not following this advice may make harder for your pages to rank for keywords included in
+these images. Therefore, it is always the best practice to ensure important text is not embedded
+in a picture. Use CSS styles to overlay these words over an image in given location.
+Furthermore, content in the image will appear very small when scaled down from a desktop to a
+smartphone screen. This makes it difficult to read and will result in a bad user experience, not
+mentioning that this text won’t be accessible by screen readers which are used by visually
+impaired searchers.
+
+4.13. Image Pages
+Overview
+To help your unique images rank higher in image search, each of them should have a dedicated
+page on your site displaying an image in full resolution. This page should also include an image
+title and description to provide users with additional relevant information regarding the image.
+Ensuring your images are easily located in searches will increase the number of people who will
+use them in articles on topics related to your industry. When they link back to your website to
+give you a credit for the image, it strengthens your site’s authority and topical relevance.
+Visuals and images created by your company are an important part of your business. These
+pages will make it easier for other people to locate and use your beautiful images, resulting in
+an improved website ranking position.
+Content Management Systems such as WordPress can create these pages for you
+automatically, meaning you only need to add a unique title and description when you upload
+each image to your site.
+
+4.14. Flash
+Overview
+Flash was developed by Adobe and allows web designers to create image and animation rich
+web pages, widgets, and games that can be opened in the browser.
+However, due to its heavy impact on the battery life of a device, browsers on mobile devices
+block Flash entirely. In 2016, Google announced it would start blocking Flash on the desktop
+because it’s slowing down the page loading. Furthermore, Flash is very insecure, putting your
+users at risk and creating usability issues, which limit the interaction of your users with it.
+While Google crawls text in Flash, it doesn’t recommend including your content in it as it doesn’t
+guarantee that other search engines can discover it, too. Furthermore, the content displayed in
+Flash won’t be accessible to your visually impaired visitors unless you also provide an
+alternative text for these users.
+For above reasons, you should avoid using Flash on your website.
+
+4.15. Code Validation
+Overview
+Your pages may occasionally contain an invalid code, which may not be visible at first.
+However, this may cause your users to encounter some trouble with viewing your content on
+certain browsers and could potentially pose a problem to search engine spiders to understand
+information included on your site.
+Although not strictly necessary, you should ensure that each of your important pages does not
+contain invalid code. This minimises the chance of errors occurring when search crawlers
+extract the content from the code on a particular page. Search engines, such as Google, have
+openly suggested adhering to W3C standards to ensure the code is easy for them to interpret.
+
+4.16. Pagination
+Overview
+Many websites use paginated pages for posts or products category pages to improve the time
+that is needed to load the content. This is because it takes a browser a shorter time to display
+10 posts than 50.
+However, Google discovered in a research that users don’t mind waiting a little bit longer to see
+more results instead of going through many paginated pages. If on average, your user needs to
+see 3 listings before finding what he or she wants (e.g. Google’s search results pages),
+displaying only 10 of them at once is perfectly fine. On the other hand, if the user goes through
+30 products before buying something, your page should show 30 items on each component
+page.
+Furthermore, when you use paginations, you need to make sure that they are set up correctly.
+Otherwise, rankings signals (aka indexing prosperities) may end up being divided across all of
+the component pages instead of being accumulated in one central place, consequently
+decreasing the chance for your category page to rank well in search.
+Therefore, you should have the rel=‘next’ and rel=‘prev’ markup added to your pages which tell
+search engines to treat all of these component pages as one block, and any signals in any of
+them will benefit all pages. Doing this will help your paginated pages appear higher in search
+results.
+
