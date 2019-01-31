@@ -1119,3 +1119,372 @@ search engines to treat all of these component pages as one block, and any signa
 them will benefit all pages. Doing this will help your paginated pages appear higher in search
 results.
 
+5. Content
+Overview
+Users find and visit your pages because of the content on your site, as well as answers
+available on them to their questions. Google’s employee confirmed that content on your pages
+is one of two the most important ranking factors. However, poor quality content will provide less
+value than other pages that already rank for keywords you target, meaning you will struggle to
+outrank them.
+In this section, we look at the keywords your site is currently displayed under in the search
+results and discuss ways of ensuring they rank higher. In addition to this, we will suggest
+content you could create to provide your customers with more value and attract new users.
+The search engines appreciate you making extra effort by creating in-depth and relevant content
+to help their users.
+
+of the search results.
+On the other hand, when your content is in-depth, it is much more valuable to searchers, as it
+does not only answer one question that they have, but potentially many more. This may make
+them more interested in your brand and what you have to offer, as your information is helpful to
+them.
+In addition, more words on the page will help your content rank for more keywords, bringing
+additional users to your site. However, don’t sacrifice the quality of your content by adding a
+meaningless text just to increase the number of words. This reduces the quality of your pages,
+making searchers leave your site.
+Generally, pages with anything under 500 words, are at risk of being seen as with thin content.
+These pages may damage your ranking, as they decrease the overall value of your site.
+This is because it decreases the chances of users to find a quality content when they arrive at
+your website. In simple terms, if 4 out of 10 pages on your site contained a lot of helpful and
+interesting information, a user would have 40% chance of finding it and having a great
+experience. When 6 out of 6 pages on your website are high quality, regardless of the page a
+user will click on, he or she will have a very high probability of finding something engaging and
+valuable.
+You can fix the thin content issue in one of the following ways:
+• Expand on them by adding more content that will be of value to your users
+• Combine them with other related pages to create more helpful content
+• Remove them from your site if they do not provide value to your users
+• If you cannot remove them, you should consider using rel=canonical, which will tell
+search engines where they can find a more in-depth page on this topic on your site
+
+5.2. Internal Duplicate Content
+Overview
+We talk about internal duplicate content when identical or very similar content appears on more
+than one page on your site. This may be caused by not properly configured content
+management system, which could automatically create duplicate pages, or occur when you
+reuse the same text on multiple pages. This repetition makes your pages less interesting to
+read, wasting users’ time when they go through the same information in multiple places on your
+site.
+Furthermore, pages with duplicate content often compete to appear in search results for the
+same query, as they contain the same text and keywords. For search engines, it is important to
+show diverse results, which increase users’ chances of finding the answer to their question.
+Showing 4 or 5 pages with identical or similar content is not beneficial as it extends the time the
+user needs to find necessary information and results in a bad experience for them.
+When Google encounters pages with duplicate or very similar content, it puts them into one
+basket, then shows the most relevant and authoritative copy, removing all the duplicates. This
+does not necessarily mean that it will keep the page you want to appear in search results.
+Therefore, it is vital that you remove all duplicate content on your site or use rel=canonical to
+point to the version that you want to have indexed, in order to prevent search engines from
+guessing which page should be displayed.
+In addition to this, Google may decrease the ranking of your site or remove it entirely from
+search results if the duplicate pages are perceived as an attempt of manipulating their rankings.
+For this and the above reasons, you should have unique content on all of your pages.
+
+5.3. External Duplicate Content
+Overview
+You may have problem with an external duplicate content when search engines see the same or
+very similar text on your and other sites. For example, when you syndicate your content on other
+sites or copy product description from a manufacturer’s site.
+When they are not sure which version is the original, they will display in the search results one
+that is the most relevant and authoritative, removing all the duplicates.
+Occasionally, the competition or a scraper site (one that copies content from other websites
+using bots) may steal text from your website. This can cause confusion amongst the search
+engines and even lead to these sites outranking you by using your own content on their pages.
+Search engines have created tools enabling you to flag unfair competition, meaning they can
+have them removed from their search results if found guilty. Therefore, it is vital to scan the Web
+every few months to combat these bad practices in your industry.
+You should also not copy third party content and add it to your site, as this is against Google
+Webmasters Guidelines.
+
+5.4. Keyword Cannibalization
+Overview
+Keyword cannibalization happens when two or more pages are competing for the same
+keyword. This can confuse the search engines and force them to show only one of your pages
+for the searcher’s query.
+This typically occurs when your website uses single terms or phrases which you would like to
+rank in searches; either in the title or in the main heading on many of your site’s pages. Usually,
+this is unintentional, but can result in several or even dozens of pages competing for the same
+keyword.
+This also splits ranking signals such as internal and external backlinks over two pages,
+decreasing the chances of you outranking your competition. You should avoid keyword
+cannibalization on your site to give your pages a higher chance to rank well in searches.
+
+5.5. Fresh Content
+Overview
+As a healthy company grows with time, your website should also have ever-growing content
+providing users with fresh and up-to-date information. This signals to users and search engines
+that your business is thriving and here to stay.
+You can do this by constantly updating and improving the quality of the content on your pages
+by adding more facts, data and helpful information that your users may need. This way, you can
+increase the loyalty of your current customers by providing them with a free value.
+Furthermore, you should be regularly creating informative blog posts, guides or videos on topics
+relevant to what your business offers. This will ensure your brand ranks for new related queries,
+bringing more searchers to your site. In the end, more relevant traffic leads to more conversions,
+and more conversions leads to more customers.
+Growing your content not only provides more value to your current users and attracts new ones,
+it also helps your site accumulate more ranking signals which will improve the position in the
+search of your important pages.
+
+5.6. Hints & Tips or How-To Content
+Overview
+Hints & Tips and How-To Content is a great chance for your business to demonstrate its
+knowledge. For instance, if you are a law firm, you can tell people which clauses to be
+particularly aware of when signing a contract. Or, if you are an estate agent, you can inform
+visitors to your site of the key aspects to getting the best deal when buying or selling a house.
+Most people do not have the time or knowledge that a company like yours does, meaning they
+can see the benefits in paying you do the legwork for them. You are able to add alternative
+content highlighting your expertise within your industry too.
+However, it is not necessary to provide all the answers yourself, as linking to helpful resources
+elsewhere on the Internet can be just as effective. A strong list of links can be bookmarked by
+users and used as a starting point for their research. Such links could be to trade group sites,
+suppliers or forums that provide relevant, useful information.
+Ultimately, Hints & Tips content should be just that - useful information that allows visitors to
+have a point of reference, helping them to resolve their queries. Having this type of content will
+ensure users view your site as a reliable source of information within your field.
+
+5.7. Content Ideas
+Overview
+Continued keyword research helps you identify untapped opportunities and trends that emerge
+within your industry, which you may not be aware of. By capitalising on these, your business
+could gain an advantage over your competitors and gain more customers.
+Furthermore, knowing the language searchers use when they look for a business such as yours
+helps you to adjust how you speak to them on your site. By having the words within your content
+similar to what your customers would use, you increase the chances of resonating with them.
+This can have a positive impact on the growth of your business.
+In addition to this, the closer the keywords are to users’ queries on your pages, the higher the
+chance that they will appear in their search results.
+
+5.8. Related Keywords
+Overview
+Both Google Search Console and Bing Webmaster Tool provide you with information regarding
+queries for which your pages already rank for. This a great place for content ideas, as it tells you
+which keyword the search engines already associate with your brand. You should then use this
+information to further optimise your current pages, helping them rank higher for these queries by
+ensuring they appear in important places on your page.
+Alternatively, you can go beyond this and create a dedicated page for each theme of keywords.
+This is a group of very similar keyword phrases, which aim to answer a similar user’s question.
+An example would be: social media; what is social media and what should I know about social
+media. This will allow your page to be even more relevant for those keywords, eventually
+increasing its chance to rank higher and providing a searcher with more information than a page
+that only mentions ‘social media’.
+
+5.9. Queries for Which Your Images Rank
+Overview
+Your images are visual content, which users may look for on Google and Bing Image Search.
+Thousands of users are looking for images related to your industry every single day. This is
+another way for your business to attract searchers, who may become future customers.
+In addition to this, interesting and unique images also create an opportunity to link back to your
+site as a source when referenced in an article on another website. This provides your site with
+new ranking signals, increasing your website’s authority and helping all of your pages to rank
+higher in the search results.
+Reviewing queries where your images are shown can help you further optimise them. You can
+do this by adding partially matched or closely matched keywords in the name of the image, the
+image Alt text and on the dedicated image page in its title and description. This should lead to a
+higher-ranking position, more visitors and more future backlinks, which will translate to a higher
+overall ranking of your pages.
+
+5.10. Internal Search Queries
+Overview
+Internal search queries highlight the words users type into your site’s search box when they are
+unable to find what they are looking for. This provides you with information on what pages
+should be more prominent on your site to make it easier for your users to navigate to them.
+Additionally, you can use this information to identify important content that your site is missing.
+By adding it to your site, you have a chance of removing frictions that may be stopping your user
+from becoming a customer.
+
+5.11. Content Pruning
+Overview
+Content Pruning is the process of reducing the number of indexed, low-quality pages that
+visitors are not interested in seeing, and which do not add value to your site. In a broad sense,
+both users and the search engines measure the quality of your site by the quality of each of your
+pages.
+You should update or de-index old content that is no longer relevant or true. The search engines
+are sophisticated enough to check whether facts stated on your site are correct. If they are not,
+it may result in less trust of your brand and your content to rank lower in the search results.
+You can identify these pages by checking those that receive the lowest number of clicks in the
+search results. You should index only those pages that you’re interested in ranking. Otherwise
+you may end up damaging your site’s rank.
+
+6. Local
+Overview
+This section focuses on helping you target users within the area in which your business
+operates. We will discuss signals, which will highlight the relevance of your company to
+searchers and search engines within a specific geographic area.
+In addition to this, we will look at other popular places online where customers are searching for
+local businesses. We will also check whether these sites possess current contact details for
+your website. If the contact details they have for your business are out of date, it will make
+calling or finding your company a frustrating experience.
+
+6.1. Country Targeting
+Overview
+When your domain uses a Country-Code Top-Level Domain (ccTLD), it receives a small ranking
+boost in that specific geographic location.
+Generic Top-Level Domains (gTLD), such as .com, .net, .io, etc., do not have geo-targeting by
+default. For this reason, Google and Bing developed tools (International Targeting and Geo-
+Targeting respectively), which allow web developers to specify the country that you would like to
+target with your website and provide this information to the search engine.
+You can also geo-target different countries with a subdomain or even a subdirectory when your
+site has a Generic Top-Level Domain. However, Country-Code Top-Level Domains has higher
+chance to rank higher in a specified country.
+Geo-targeting will improve your ranking in a selected country, but it may make it more difficult
+for your website to be listed in search results in other countries. Therefore, you should only use
+it when a page on your site targets a single country. Not choosing anything will leave the
+decision to search engines and their best judgment. Selecting ‘Unlisted’ will prevent them from
+associating your website with any country.
+
+6.2. Server Location
+Overview
+The geographic location of the server you use to host your website can increase your site’s
+relevance in the country in which it is located, because it is used by search engines as one of
+the signals to determine for which users your content is the most helpful.
+Keeping your website in a country where the majority of your customers live can give you a
+slightly higher chance to reach those users. If your site is translated into a different language,
+you could host that translation on a separate server, which is located in the country where that
+language is used. However, this is more a nice-to-have than a critical factor to have your pages
+appearing in the search results of these countries.
+
+6.3. Geo-Focused Keywords
+Overview
+When a local presence is important to your business you need to highlight the relevance of your
+company and content, within a specific region, to the users and search engines. You can do this
+by using geo-focused keywords (e.g. car dealer in Dublin or construction company in Leinster)
+at significant places on your pages. These could be the:
+• Page title
+• Meta description
+• Tagline
+• URL
+• Heading
+• First paragraph
+• Alt tag of first image
+• Internal links anchor text
+It is not necessary to have a geo-location in all of these places. However, you do need to find a
+healthy balance, ensuring content on each of your pages sounds natural and is interesting to
+read. Therefore, it is recommended to display them at a few of these locations, as this will help
+you rank higher in local searches.
+
+6.4. Business Name, Address, Phone (NAP)
+Overview
+Contact information for your business, such as your company name, address, and phone
+number, should be visible on every page of your website. As a result, this makes easier for your
+users to find your contact details and figure out where your business is based when they arrive
+at your site.
+Furthermore, this strengthens the belief in search engines that your company is highly relevant
+to people leaving in this geographic area. This makes them more confident and willing to display
+your business in search results when looking for your products or services.
+We also recommend showing your opening hours alongside the contact information, as this
+ensures your customers know the best time to reach your business. An ideal location to place
+such information would be in the footer, at the bottom of each of your pages. Your contact
+details should also be marked-up with Schema to make it easier for search engines to process.
+
+6.5. Google My Business
+Overview
+Google My Business is a tool that allows you to provide Google with the most important
+information about your company. This information is then displayed directly in search for local
+and branded queries, making it easier and quicker for users to access. Such information may
+include; phone number, store location, area of service, nature of business and opening hours.
+Users will then be able to call or text your business directly via the search results by clicking on
+the number provided when viewing your page on a mobile phone.
+In addition to this, your business will then be eligible to appear in the ‘Local Pack’, which is a
+search feature that Google displays above normal links (organic results). This feature lists local
+businesses with their location highlighted on the map, which are relevant to the user’s query.
+Having a Google My Business profile will also allow users to find your business when using
+Google Maps, both on desktop and mobile. This would usually occur when the user is exploring
+the area in which your business is located, or when they are searching for your type of business
+within the ‘Maps’ application. Google Maps will then show them directions and even navigate
+them to your business via the fastest route. Therefore, it is important to ensure Google has the
+correct location of your business.
+To help your Google My Business profile rank well in the search results, it is essential that you
+verify it and fill out all the details about your business, added photos of your store, linked to your
+site’s home page or a store location-specific page and have at least a few reviews from your
+customers.
+
+6.6. Bing Places for Business
+Overview
+Bing also provides you with a tool allowing you to create an online business profile on their
+platform in the same way as Google. As Bing has over a 20% share in the global search market,
+you should add your contact details, opening hours, services provided and photos to this
+platform too. This information will then be directly displayed in the search results, enabling your
+users faster access to it.
+Furthermore, the location of your business will be displayed to Bing Maps users when they are
+looking for a business such as yours in the same area. Users will then be able to easily call you
+or receive directions directly to the front door of your store.
+
+6.7. Apple Maps
+Overview
+Apple Maps provide directions and information to iOS users about local businesses. Most of the
+time this information is pulled from Yelp listings. However, Apple has created a tool allowing you
+to submit your company’s details directly to them, significantly improving the accuracy of this
+information. Additionally, you will be able to connect your social media accounts to your Apple
+listing.
+Placing your business on Apple Maps could deliver additional customers to your doorstep.
+Therefore, it is important for your company to ensure Apple has accurate information.
+
+6.8. Local Citations
+Overview
+Local citations are mentions of your business name, address, phone number and website on
+third-party sites. It is important for your company to display correct details in these citations, as
+searchers often use them to find businesses similar to yours. Incorrect company information
+could diminish user experience by directing them to an old location or prompting them to call a
+dead number.
+Furthermore, Google views correct details in local citations as a reason to trust your website.
+Therefore, if your basic business information (name, address and phone number) matches the
+details provided on your Google My Business page, Google will have more confidence in your
+site and boost your ranking.
+
+6.9. Reviews
+Overview
+Reviews left on local listings and business directories help potential customers and search
+engines to form an opinion on how satisfied customers were after engaging with you. In other
+words, what your customers write in their reviews influences your ranking. Each of your
+company’s listings should have at least a few reviews, as this will help bring new visitors to your
+store.
+You can increase the number of reviews on each listing by asking your happy customers if they
+could share their experience with others on a specific site. You can also send your customers
+an email with a link to the site on which you would like them to leave you a review. The majority
+of customers are happy to do this when asked.
+Regular reviews on your site indicate genuine feedback and that your business is consistently
+delivering great service.
+In addition to this, it is not all-important for each review to receive a 5-star rating. It is normal for
+any business to have low scoring reviews from time to time. Providing your average score is
+above a 4-star rating, you are doing great.
+If your company only receives 5-star reviews, this often looks too good to be true. In addition,
+customer expectation will become very high, making it more difficult to satisfy them. This could
+result in negative reviews or lost customers when their experiences do not match their
+expectations.
+Customer feedback also provides you with valuable information on which areas your business
+should improve in order to increase the number of repeat customers. This should be monitored
+and used by your company.
+
+6.10. Responses to Reviews
+Overview
+Responding to reviews is a great way to build strong relationships with your customers. This
+shows that their feedback is important to you and that you appreciate their time in writing a
+review.
+Furthermore, it gives you’re an opportunity to increase relevance of your online profiles by
+phrasing your response in such a way to mentioning your primary keyword, product or. It is
+important to not overdo it, which could cause your reply to sound strange.
+Your responses are incredibly vital in terms of damage control when a customer leaves a bad
+review about their experience with your company. This presents you with an opportunity to
+transform unhappy customers to happy ones, whilst showing potential customers that you value
+all feedback.
+You should also thank each customer who leaves you 4 and 5-star reviews and engage in a
+conversation by relating directly to their feedback. When receiving 2 and 3-star reviews, they
+should be responded to immediately, apologising for any inconvenience and providing a plan of
+action as to how you will prevent a repeat experience in the future. For reviews with 1-star, take
+extra time to investigate what caused this feedback.
+
+6.11. Physical Web
+Overview
+The Physical Web enables your customers to discover web pages associated with your
+business objects and locations. It is powered by either Bluetooth Low Energy (BLE) beacons or
+Android devices, which have installed the Beacon Toy App that broadcast URLs to nearby
+phones.
+The Chrome 49 browser and the above display these URLs via Nearby Notifications, and other
+mobile browsers are working on doing so in the near future. Customers with Chrome devices
+can already receive your notifications when they are near your company’s beacons if they have
+an active data connection with Bluetooth and Location turned on.
+These notifications could provide your users with additional information regarding your products
+and services when they are inside or near your business. Furthermore, they could be used to
+prompt your customers to sign up to your newsletter, take a survey, create a membership
+account on your site, or inform them of your latest deals.
+
+
