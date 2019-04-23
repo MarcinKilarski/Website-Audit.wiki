@@ -1,5 +1,5 @@
 
-# Converting Latest Markdown Files into Microsoft Word Document
+## Instructions
 
 Follow the instructions below to convert the most up-to-date version of the report into Word file.
 
